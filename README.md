@@ -1,1 +1,1 @@
-readme placeholder
+# christmas-party-2026
